@@ -1,107 +1,124 @@
-Hi, I'm Yiyang Liu 👋
+# Hi, I'm Yiyang Liu 👋
 
-I'm a Computer Science & Mathematics student at the University of Maryland interested in software engineering, full-stack development, systems programming, and building technology that solves real problems.
+I'm a **Computer Science & Mathematics student at the University of Maryland** interested in software engineering, full-stack development, systems programming, and building technology that solves real problems.
 
-I'm currently a Web Optimization Intern at PROJXON, where I've built production web experiences, developed SEO automation tooling, and worked on technical SEO and Answer Engine Optimization for client websites.
+I'm currently a **Web Optimization Intern at [PROJXON](https://github.com/PROJXON)**, where I've built production web experiences, developed SEO automation tooling, and worked on technical SEO and Answer Engine Optimization for client websites.
 
-I enjoy working across the stack — from React and TypeScript interfaces to Python automation, C systems programming, and everything in between.
+I enjoy working across the stack — from **React and TypeScript interfaces** to **Python automation**, **C systems programming**, and everything in between.
 
-🚀 Featured Work
-OrkaOS
+## 🚀 Featured Work
 
-React · TypeScript · Vite · SVG · Responsive Design
+### [OrkaOS](https://github.com/PROJXON/OrkaOS)
 
-Designed and developed the complete product website for OrkaOS, transforming complex SaaS workflows into an interactive, responsive web experience.
+**React · TypeScript · Vite · SVG · Responsive Design**
 
-Built the website from the ground up in React
-Created reusable component and visual systems with modular SVG assets
-Developed animations and interactive product experiences
-Designed responsive layouts across desktop, tablet, and mobile
-Improved accessibility and added reduced-motion support
-Optimized assets and frontend performance
-Iterated on UX, hierarchy, visual storytelling, and brand consistency
-SEO Master Tracker
+Designed and developed the complete product website for **OrkaOS**, transforming complex SaaS workflows into an interactive, responsive web experience.
 
-Python · Google Search Console · GA4 · PageSpeed Insights · Google Sheets
+* Built the website from the ground up in React
+* Created reusable component and visual systems with modular SVG assets
+* Developed animations and interactive product experiences
+* Designed responsive layouts across desktop, tablet, and mobile
+* Improved accessibility and added reduced-motion support
+* Optimized assets and frontend performance
+* Iterated on UX, hierarchy, visual storytelling, and brand consistency
+
+---
+
+### [SEO Master Tracker](https://github.com/PROJXON/seo-master-tracker)
+
+**Python · Google Search Console · GA4 · PageSpeed Insights · Google Sheets**
 
 Designed and built an automated system for tracking and auditing website SEO performance.
 
-Integrated data from Google Search Console, Google Analytics 4, and PageSpeed Insights
-Automated collection and reporting of website performance data
-Built site-auditing tools for identifying issues such as broken links
-Created workflows for organizing SEO data in Google Sheets
-Reduced repetitive manual analysis through Python automation
-Sustainable Earth
+* Integrated data from **Google Search Console, Google Analytics 4, and PageSpeed Insights**
+* Automated collection and reporting of website performance data
+* Built site-auditing tools for identifying issues such as broken links
+* Created workflows for organizing SEO data in Google Sheets
+* Reduced repetitive manual analysis through Python automation
 
-React · TypeScript · Flask · Plaid API · Gemini API
+---
 
-🏆 Winner — Most Sustainable Hack, Bitcamp 2025
+### [Sustainable Earth](https://github.com/Lanny76/SustainableEarth)
+
+**React · TypeScript · Flask · Plaid API · Gemini API**
+
+🏆 **Winner — Most Sustainable Hack, Bitcamp 2025**
 
 Built a full-stack eco-finance application that helps users understand the environmental impact of their spending and discover more sustainable alternatives.
 
-Integrated the Plaid API to securely authenticate users and retrieve transaction data
-Built a full-stack web application for analyzing spending behavior
-Used the Gemini API to evaluate data and recommend sustainable alternatives
-Developed an interactive experience that gamifies environmentally conscious spending
-Systems & Software Engineering Portfolio
+* Integrated the **Plaid API** to securely authenticate users and retrieve transaction data
+* Built a full-stack web application for analyzing spending behavior
+* Used the **Gemini API** to evaluate data and recommend sustainable alternatives
+* Developed an interactive experience that gamifies environmentally conscious spending
 
-Java · C · x86-64 Assembly · pthreads · mmap
+---
+
+### [Systems & Software Engineering Portfolio](https://github.com/Lanny76/Engineering-Portfolio)
+
+**Java · C · x86-64 Assembly · pthreads · mmap**
 
 A collection of systems, algorithms, and software engineering projects where public source code is restricted by academic integrity policies.
 
 Projects include:
 
-🎮 BlockDrop Game Engine — collision detection, geometric rotations, game-state logic, and decoupled rendering in Java
-🧠 Custom Memory Allocator — manual heap management using mmap, pointer arithmetic, doubly linked lists, and block coalescing
-⚡ High-Performance Matrix Engine — cache-aware algorithms and multithreaded matrix computation with POSIX threads
-📊 C Data Visualizer — financial data parsing, algorithmic pattern detection, and graphical visualization
-💼 Professional Experience
-PROJXON — Web Optimization Intern
+* 🎮 **BlockDrop Game Engine** — collision detection, geometric rotations, game-state logic, and decoupled rendering in Java
+* 🧠 **Custom Memory Allocator** — manual heap management using `mmap`, pointer arithmetic, doubly linked lists, and block coalescing
+* ⚡ **High-Performance Matrix Engine** — cache-aware algorithms and multithreaded matrix computation with POSIX threads
+* 📊 **C Data Visualizer** — financial data parsing, algorithmic pattern detection, and graphical visualization
 
-March 2026 – Present
+## 💼 Professional Experience
 
-I work at the intersection of software engineering, web development, analytics, and search optimization.
+### PROJXON — Web Optimization Intern
 
-In addition to building OrkaOS and SEO Master Tracker, I've worked on production client websites including AskSarah, where I:
+**March 2026 – Present**
 
-Identified technical SEO and content visibility gaps
-Worked with Google Analytics 4, Google Search Console, Screaming Frog, and PageSpeed Insights
-Improved canonical tags, metadata, and heading structure
-Implemented JSON-LD structured data
-Performed keyword research, competitive analysis, and keyword mapping
-Worked on Answer Engine Optimization (AEO) and AI search visibility
-🛠️ Technologies
+I work at the intersection of **software engineering, web development, analytics, and search optimization**.
 
-Languages
+In addition to building OrkaOS and SEO Master Tracker, I've worked on production client websites including [AskSarah](https://github.com/PROJXON/asksarah), where I:
 
-Python Java C Rust OCaml JavaScript TypeScript SQL HTML CSS MATLAB
+* Identified technical SEO and content visibility gaps
+* Worked with **Google Analytics 4, Google Search Console, Screaming Frog, and PageSpeed Insights**
+* Improved canonical tags, metadata, and heading structure
+* Implemented **JSON-LD structured data**
+* Performed keyword research, competitive analysis, and keyword mapping
+* Worked on **Answer Engine Optimization (AEO)** and AI search visibility
 
-Web & Software
+## 🛠️ Technologies
 
-React Vite Flask Git GitHub Cloudflare
+**Languages**
 
-Systems
+`Python` `Java` `C` `Rust` `OCaml` `JavaScript` `TypeScript` `SQL` `HTML` `CSS` `MATLAB`
 
-C11 x86-64 Assembly pthreads mmap GDB Valgrind
+**Web & Software**
 
-Cloud & Infrastructure
+`React` `Vite` `Flask` `Git` `GitHub` `Cloudflare`
 
-AWS EC2 S3 VPC Lightsail
+**Systems**
 
-Analytics & Search
+`C11` `x86-64 Assembly` `pthreads` `mmap` `GDB` `Valgrind`
 
-Google Analytics 4 Google Search Console PageSpeed Insights Technical SEO AEO
+**Cloud & Infrastructure**
 
-🎓 Education
+`AWS` `EC2` `S3` `VPC` `Lightsail`
 
-University of Maryland, College Park
-B.S. in Computer Science & Mathematics · Expected May 2028
+**Analytics & Search**
 
-GPA: 3.983
-Banneker/Key Scholar
-📫 Connect With Me
-LinkedIn
-GitHub
-Email: yiyangliu254@gmail.com
+`Google Analytics 4` `Google Search Console` `PageSpeed Insights` `Technical SEO` `AEO`
+
+## 🎓 Education
+
+**University of Maryland, College Park**
+B.S. in **Computer Science & Mathematics** · Expected May 2028
+
+* GPA: **3.983**
+* **Banneker/Key Scholar**
+
+## 📫 Connect With Me
+
+* [LinkedIn](https://www.linkedin.com/in/yiyang-liu-umd/)
+* [GitHub](https://github.com/Lanny76)
+* Email: **[yiyangliu254@gmail.com](mailto:yiyangliu254@gmail.com)**
+
+---
 
 I'm always interested in learning new technologies, tackling difficult engineering problems, and building software with real-world impact.

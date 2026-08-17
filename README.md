@@ -2,6 +2,8 @@
 
 I'm a **Computer Science & Mathematics student at the University of Maryland** interested in software engineering, full-stack development, systems programming, and building technology that solves real problems.
 
+I'm a **U.S. Citizen**.
+
 I'm currently a **Web Optimization Intern at [PROJXON](https://github.com/PROJXON)**, where I've built production web experiences, developed SEO automation tooling, and worked on technical SEO and Answer Engine Optimization for client websites.
 
 I enjoy working across the stack — from **React and TypeScript interfaces** to **Python automation**, **C systems programming**, and everything in between.

@@ -4,8 +4,6 @@ I'm a **Computer Science & Mathematics student at the University of Maryland** i
 
 I'm a **U.S. Citizen**.
 
-I'm currently a **Web Optimization Intern at [PROJXON](https://github.com/PROJXON)**, where I've built production web experiences, developed SEO automation tooling, and worked on technical SEO and Answer Engine Optimization for client websites.
-
 I enjoy working across the stack — from **React and TypeScript interfaces** to **Python automation**, **C systems programming**, and everything in between.
 
 ## 🚀 Featured Work
@@ -72,9 +70,9 @@ Projects include:
 
 ### PROJXON — Web Optimization Intern
 
-**March 2026 – Present**
+**March 2026 – September 2026**
 
-I work at the intersection of **software engineering, web development, analytics, and search optimization**.
+I worked at the intersection of **software engineering, web development, analytics, and search optimization**.
 
 In addition to building OrkaOS and SEO Master Tracker, I've worked on production client websites including [AskSarah](https://github.com/PROJXON/asksarah), where I:
 

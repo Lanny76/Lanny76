@@ -40,7 +40,7 @@ Designed and built an automated system for tracking and auditing website SEO per
 
 ### [Sustainable Earth](https://github.com/Lanny76/SustainableEarth)
 
-**React · TypeScript · Flask · Plaid API · Gemini API**
+**React · TypeScript · Express · Plaid API · Gemini API**
 
 🏆 **Winner — Most Sustainable Hack, Bitcamp 2025**
 
